@@ -1,0 +1,101 @@
+deploy/fitpulse.service
+  s_5e10eaa7830148::t_1619f7465afc3a 1-23
+deploy/nginx-fitpulse.conf
+  s_5e10eaa7830148::t_edb946e2777c01 1-15
+public/app.js
+  s_5e10eaa7830148::t_7055707fdb110c 1-1672
+public/ble-hr.js
+  s_5e10eaa7830148::t_52d7abdec9a2ce 1-143
+public/charts.js
+  s_5e10eaa7830148::t_3aeaab104579a7 1-284
+public/findband.js
+  s_5e10eaa7830148::t_d1a9a9d6773382 1-250
+public/hrv.js
+  s_5e10eaa7830148::t_47cdeccfe7f16e 1-77
+public/icons/icon.svg
+  s_5e10eaa7830148::t_43fd0596de95e1 1
+public/index.html
+  s_5e10eaa7830148::t_fa2b9113b3d32e 1-47
+public/manifest.webmanifest
+  s_5e10eaa7830148::t_c0866f33926f52 1-17
+public/oximeter.js
+  s_5e10eaa7830148::t_d47a8d723d6422 1-120
+public/privacy.html
+  s_5e10eaa7830148::t_00cbf5e781acb7 1-46
+public/sensors.js
+  s_5e10eaa7830148::t_546ad9dfc9acc1 1-155
+public/styles.css
+  s_5e10eaa7830148::t_c64e48eba698f7 1-624
+public/sw.js
+  s_5e10eaa7830148::t_65bde11efb88bc 1-61
+public/zonecoach.js
+  s_5e10eaa7830148::t_4d3974a339b4cc 1-58
+scripts/make-icons.js
+  s_5e10eaa7830148::t_5d803d9c664444 1-73
+src/bodyage.js
+  s_5e10eaa7830148::t_5c0ead71535a6b 1-94
+src/coach.js
+  s_5e10eaa7830148::t_1047c9b875d6a9 1-255
+src/config.js
+  s_5e10eaa7830148::t_14cac98b5893a1 1-37
+src/crypto.js
+  s_5e10eaa7830148::t_1dc4cec8805cdb 1-42
+src/db.js
+  s_5e10eaa7830148::t_53c72629bee039 1-99
+src/demo.js
+  s_5e10eaa7830148::t_e0ed33a562ee78 1-189
+src/findband.js
+  s_5e10eaa7830148::t_e71b6f7a52c801 1-115
+src/google.js
+  s_5e10eaa7830148::t_56cfb54da39e4b 1-207
+src/illness.js
+  s_5e10eaa7830148::t_69406e70c1915c 1-33
+src/live.js
+  s_5e10eaa7830148::t_91650c31d9091c 1-162
+src/metrics.js
+  s_5e10eaa7830148::t_e23959eb605398 1-386
+src/push.js
+  s_5e10eaa7830148::t_4ead6c9c3979c5 1-98
+src/server.js
+  s_5e10eaa7830148::t_5a6422e2b06941 1-420
+src/strength.js
+  s_5e10eaa7830148::t_77c6687d215b77 1-215
+src/stress.js
+  s_5e10eaa7830148::t_8dcb0edf108df0 1-253
+src/sync.js
+  s_5e10eaa7830148::t_4ea4fcc590fa99 1-365
+src/time.js
+  s_5e10eaa7830148::t_ceef8211f4b2a0 1-67
+test/coach.test.js
+  s_5e10eaa7830148::t_eb0a560f500a4b 1-113
+test/findband.test.js
+  s_5e10eaa7830148::t_71b0360d1482e6 1-63
+test/metrics.test.js
+  s_5e10eaa7830148::t_579e3727567f2c 1-57
+test/oximeter.test.js
+  s_5e10eaa7830148::t_18a8a87bd70b59 1-29
+test/strength.test.js
+  s_5e10eaa7830148::t_36366da3f654c0 1-50
+test/stress.test.js
+  s_5e10eaa7830148::t_d65aebc43edcd0 1-79
+test/sync.test.js
+  s_5e10eaa7830148::t_b422615f6c6c57 1-195
+test/training.test.js
+  s_5e10eaa7830148::t_89f1867ce131a7 1-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "66dac5fa0271a1fa3b21f98a9915e3bdde57c23a",
+  "prompts": {},
+  "sessions": {
+    "s_5e10eaa7830148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0dcc83e-13b2-41e0-b596-131e61667cc2",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Boris Goshevski <94558903+RMXofficial@users.noreply.github.com>"
+    }
+  }
+}
