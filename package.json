@@ -1,0 +1,21 @@
+{
+  "name": "fitpulse",
+  "version": "1.0.0",
+  "description": "Self-hosted Fitbit dashboard (PWA) built on the Google Health API",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "demo": "DEMO=1 node --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/",
+    "icons": "node scripts/make-icons.js"
+  },
+  "dependencies": {
+    "web-push": "3.6.7"
+  },
+  "license": "MIT",
+  "author": "Boris Goshevski"
+}

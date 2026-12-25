@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.db-shm
+*.db-wal
+node_modules/
+*.local.txt
+*.pem
+*.key
+.DS_Store
