@@ -1,0 +1,23 @@
+[Unit]
+Description=FitPulse (Fitbit dashboard via Google Health API)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/fitpulse
+Environment=ENV_FILE=/etc/fitpulse.env
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning src/server.js
+Restart=always
+RestartSec=5
+User=www-data
+Group=www-data
+# data/ (SQLite) must be writable by the service user
+ReadWritePaths=/opt/fitpulse/data
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
