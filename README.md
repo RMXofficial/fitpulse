@@ -1,5 +1,7 @@
 # FitPulse
 
+[![CI](https://github.com/RMXofficial/fitpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/RMXofficial/fitpulse/actions/workflows/ci.yml)
+
 > **Note:** a personal portfolio project, not a commercial product or a medical tool. The demo mode uses made-up data.
 
 A self-hosted fitness dashboard, installable as a PWA, that syncs wearable data through the **Google Health API (v4)**, stores it in SQLite and derives its own recovery, training-load, stress and sleep estimates.
@@ -84,7 +86,7 @@ For a server install, adapt [`deploy/fitpulse.service`](deploy/fitpulse.service)
 npm test
 ```
 
-38 tests cover the calculations, the coach scenarios, Bluetooth packet parsing, token encryption and a full sync against a mocked Google Health API. They do not call Google or real hardware.
+38 tests cover the calculations, the coach scenarios, Bluetooth packet parsing, token encryption and a full sync against a mocked Google Health API. They do not call Google or real hardware. GitHub Actions runs them on Node.js 22 and 26 for pushes to `main` and for pull requests.
 
 ## Design decisions
 
@@ -101,7 +103,7 @@ npm test
 - Data is only as fresh as the wearable's sync to Google, and available data types depend on device and region.
 - Web Bluetooth is not available in iOS Safari; hardware support varies.
 - Login rate limiting is in memory and trusts the `X-Real-IP` header, so expose the app only behind a reverse proxy that sets it.
-- The service is not containerised and there is no CI pipeline yet.
+- The service is not containerised.
 - The UI loads fonts from Google Fonts, and the band map embeds OpenStreetMap, so those requests leave your server.
 
 ## License
