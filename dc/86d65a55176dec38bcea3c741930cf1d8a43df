@@ -1,0 +1,23 @@
+.github/workflows/ci.yml
+  s_5e10eaa7830148::t_81d138546b68bc 1-25
+README.md
+  s_5e10eaa7830148::t_e8afaf28b5b8a9 3-4,89,106
+package.json
+  s_5e10eaa7830148::t_59050c13e0bb98 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dc86d65a55176dec38bcea3c741930cf1d8a43df",
+  "prompts": {},
+  "sessions": {
+    "s_5e10eaa7830148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0dcc83e-13b2-41e0-b596-131e61667cc2",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Boris Goshevski <94558903+RMXofficial@users.noreply.github.com>"
+    }
+  }
+}
